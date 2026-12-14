@@ -1,5 +1,11 @@
 # Disaster Tweet Classification
+## 🚀 Live Application
 
+Try the deployed Disaster Tweet Classification application:
+
+**[Click here to open the live app](https://disastertweet-classification.streamlit.app/)**
+
+This application uses NLP, TF-IDF vectorization, and Logistic Regression to classify tweets as Disaster or Non-Disaster.
 ## Project Overview
 This project uses Natural Language Processing (NLP) and Machine Learning to classify tweets into two categories: Disaster and Non-Disaster.
 
